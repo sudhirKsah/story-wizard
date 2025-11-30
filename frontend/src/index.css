@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Storybook typography */
+:root{
+	--serif-font: 'Playfair Display', serif;
+	--ui-font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+
+body { font-family: var(--ui-font); }
+
+.storybook-text { font-family: var(--serif-font); color: #111827; }
+.storybook-text p { font-size: 16px; line-height: 1.7; }
+.storybook-text p:first-letter { font-size: 64px; font-weight: 700; float: left; line-height: 0.8; margin-right: 10px; color: #0f172a; }
+
+.page-turn { transform-style: preserve-3d; perspective: 1200px; }
+.page-card { backface-visibility: hidden; transform-origin: left center; }
+
